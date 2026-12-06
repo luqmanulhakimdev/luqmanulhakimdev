@@ -9,7 +9,7 @@
 </p>
 
 [![Website](https://img.shields.io/badge/Portfolio-luqmanulhakimdev.github.io-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://luqmanulhakimdev.github.io/portofolio/)
-[![Resume](https://img.shields.io/badge/Resume-PDF-DC2626?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://github.com/luqmanulhakimdev/portofolio/blob/master/assets/cv/CV_Luqmanul_Hakim.pdf)
+[![Resume](https://img.shields.io/badge/Resume-PDF-DC2626?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://github.com/luqmanulhakimdev/portofolio/blob/master/assets/cv/Resume%20-%20Luqmanul%20Hakim.pdf)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/luqmanul-hakim-44a753199/)
 [![Email](https://img.shields.io/badge/Email-luqmanulhakim.dev@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:luqmanulhakim.dev@gmail.com)
 
